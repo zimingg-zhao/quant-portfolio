@@ -1,0 +1,8 @@
+item,value
+hedge_alpha,10.0990422014264
+hedge_beta,1.2465738293623603
+strategy_total_return,0.4848918070084427
+strategy_annual_volatility,0.11847017949344603
+strategy_max_drawdown,-0.06793237814136266
+strategy_sharpe,1.6766700384154127
+trade_signal_changes,35.0
